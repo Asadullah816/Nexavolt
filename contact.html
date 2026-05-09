@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Nexa Volt Energy Solutions</title>
+    <meta name="description" content="Get in touch with Nexa Volt Energy Solutions for premium EV charging installations and maintenance in Dubai and across the UAE.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-hero {
+            height: 400px;
+            background: linear-gradient(rgba(0, 43, 91, 0.8), rgba(0, 43, 91, 0.8)), url('https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&q=80&w=1920') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        .contact-section {
+            padding: var(--section-padding);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 60px;
+        }
+
+        .contact-info-cards {
+            display: grid;
+            gap: 20px;
+        }
+
+        .info-card {
+            background: var(--bg-light);
+            padding: 30px;
+            border-radius: 20px;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            transition: var(--transition-smooth);
+        }
+
+        .info-card:hover {
+            background: white;
+            box-shadow: var(--shadow-premium);
+            transform: translateX(10px);
+        }
+
+        .info-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        .contact-form-container {
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-premium);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            font-family: inherit;
+            transition: var(--transition-smooth);
+        }
+
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none;
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.1);
+        }
+
+        .map-container {
+            height: 450px;
+            background: #eee;
+            border-radius: 20px;
+            margin-top: 60px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .map-placeholder {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo-text">NEXA<span>VOLT</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="contact.html" class="btn btn-secondary">Get a Quote</a></li>
+                </ul>
+                <div class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 data-reveal>Contact Us</h1>
+            <p data-reveal>We're here to help you power your future.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div class="contact-info" data-reveal>
+                    <h2 style="color: var(--primary-color); margin-bottom: 30px;">Get in Touch</h2>
+                    <p style="margin-bottom: 40px;">Have questions about EV charging? Our team of experts is ready to provide you with the best solutions for your property.</p>
+                    
+                    <div class="contact-info-cards">
+                        <div class="info-card">
+                            <div class="info-icon">📍</div>
+                            <div>
+                                <h4>Our Location</h4>
+                                <p>Dubai, United Arab Emirates</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">📞</div>
+                            <div>
+                                <h4>Phone Number</h4>
+                                <p>+971-XXXXXXXXX</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">✉️</div>
+                            <div>
+                                <h4>Email Address</h4>
+                                <p>info@nexavoltenergy.com</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon">💬</div>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>+971-XXXXXXXXX</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-container" data-reveal>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Interested In</label>
+                            <select id="service" name="service">
+                                <option value="installation">EV Charger Installation</option>
+                                <option value="maintenance">Maintenance & Repair</option>
+                                <option value="survey">Site Survey</option>
+                                <option value="smart">Smart Solutions</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Map Placeholder -->
+            <div class="map-container" data-reveal>
+                <div class="map-placeholder">
+                    <div style="font-size: 40px; margin-bottom: 10px;">📍</div>
+                    <h3>Google Maps Integration</h3>
+                    <p>Our office is located in the heart of Dubai.</p>
+                </div>
+                <!-- In a real scenario, you would embed the Google Maps iframe here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo-text">NEXA<span>VOLT</span></a>
+                    <p>Leading the transition to sustainable mobility in the UAE through innovative EV charging infrastructure.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Installation</a></li>
+                        <li><a href="services.html">Maintenance</a></li>
+                        <li><a href="services.html">Site Survey</a></li>
+                        <li><a href="services.html">Smart Charging</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>📍 Dubai, United Arab Emirates</p>
+                    <p>📞 +971-XXXXXXXXX</p>
+                    <p>✉️ info@nexavoltenergy.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nexa Volt Energy Solutions. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

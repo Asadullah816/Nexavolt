@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexa Volt Energy Solutions | Smart EV Charging Solutions UAE</title>
+    <meta name="description" content="Nexa Volt Energy Solutions provides premium EV charging installation and maintenance services across the UAE. Powering the future with smart energy.">
+    <meta name="keywords" content="EV Charger Installation UAE, EV Charger Dubai, Electric Vehicle Charging Solutions UAE, EV Charging Maintenance Dubai">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Nexa Volt Energy Solutions | Smart EV Charging">
+    <meta property="og:description" content="Reliable, efficient, and future-ready EV charging installation and maintenance services across the UAE.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nexavoltenergy.com">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Home Page Specific Styles */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 43, 91, 0.7), rgba(0, 43, 91, 0.7)), url('https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&q=80&w=1920') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            margin-bottom: 20px;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            animation: fadeInUp 1s ease-out 0.2s backwards;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            animation: fadeInUp 1s ease-out 0.4s backwards;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Stats Section */
+        .stats-section {
+            background: var(--bg-light);
+            padding: 60px 0;
+            margin-top: -50px;
+            position: relative;
+            z-index: 10;
+            border-radius: 20px;
+            box-shadow: var(--shadow-premium);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .stat-item p {
+            color: #666;
+            font-weight: 500;
+        }
+
+        /* Service Cards */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-premium);
+            transition: var(--transition-smooth);
+            border: 1px solid #eee;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--secondary-color);
+        }
+
+        .service-icon {
+            font-size: 40px;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+
+        /* Why Choose Us */
+        .why-us {
+            background: var(--primary-color);
+            color: white;
+            padding: var(--section-padding);
+        }
+
+        .why-us .section-title h2 {
+            color: white;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .feature-item {
+            display: flex;
+            gap: 20px;
+        }
+
+        .feature-icon {
+            width: 50px;
+            height: 50px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            color: var(--secondary-color);
+            font-size: 24px;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: var(--section-padding);
+            background: linear-gradient(135deg, var(--primary-color), #004a99);
+            color: white;
+            text-align: center;
+        }
+
+        .cta-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo-text">NEXA<span>VOLT</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html" class="btn btn-secondary">Get a Quote</a></li>
+                </ul>
+                <div class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Powering the Future with Smart EV Charging Solutions</h1>
+                <p>Reliable, efficient, and future-ready EV charging installation and maintenance services across the UAE.</p>
+                <div class="hero-btns">
+                    <a href="contact.html" class="btn btn-secondary">Get a Quote</a>
+                    <a href="about.html" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <div class="container">
+        <section class="stats-section">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3><span class="counter" data-target="500">0</span>+</h3>
+                    <p>Installations</p>
+                </div>
+                <div class="stat-item">
+                    <h3><span class="counter" data-target="150">0</span>+</h3>
+                    <p>Corporate Clients</p>
+                </div>
+                <div class="stat-item">
+                    <h3><span class="counter" data-target="7">0</span></h3>
+                    <p>Emirates Covered</p>
+                </div>
+                <div class="stat-item">
+                    <h3><span class="counter" data-target="24">0</span>/7</h3>
+                    <p>Support</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- About Preview -->
+    <section class="about-preview" style="padding: var(--section-padding);">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+                <div data-reveal>
+                    <img src="https://images.unsplash.com/photo-1558444479-c84825927135?auto=format&fit=crop&q=80&w=800" alt="EV Charging Station" style="border-radius: 20px; box-shadow: var(--shadow-premium);">
+                </div>
+                <div data-reveal>
+                    <h4 style="color: var(--secondary-color); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 10px;">Who We Are</h4>
+                    <h2 style="font-size: 2.5rem; color: var(--primary-color);">Leading EV Charging Experts in Dubai</h2>
+                    <p style="margin-bottom: 30px; font-size: 1.1rem; color: #555;">Nexa Volt Energy Solutions is a trusted EV charging company in Dubai delivering high-quality installation and maintenance services. We ensure safety, efficiency, and long-term performance for all charging systems.</p>
+                    <a href="about.html" class="btn btn-primary">Read Our Story</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" style="padding: var(--section-padding); background: var(--bg-light);">
+        <div class="container">
+            <div class="section-title" data-reveal>
+                <h2>Our Core Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-reveal>
+                    <div class="service-icon">⚡</div>
+                    <h3>EV Charger Installation</h3>
+                    <p>Professional installation for residential villas and commercial buildings with certified safety standards.</p>
+                    <a href="services.html" style="color: var(--secondary-color); font-weight: 600; display: inline-block; margin-top: 15px;">Learn More →</a>
+                </div>
+                <div class="service-card" data-reveal>
+                    <div class="service-icon">🛠️</div>
+                    <h3>Maintenance & Repair</h3>
+                    <p>Comprehensive maintenance plans to ensure your charging infrastructure remains operational 24/7.</p>
+                    <a href="services.html" style="color: var(--secondary-color); font-weight: 600; display: inline-block; margin-top: 15px;">Learn More →</a>
+                </div>
+                <div class="service-card" data-reveal>
+                    <div class="service-icon">📊</div>
+                    <h3>Smart Solutions</h3>
+                    <p>Cloud-based management systems for monitoring energy usage and billing for commercial operators.</p>
+                    <a href="services.html" style="color: var(--secondary-color); font-weight: 600; display: inline-block; margin-top: 15px;">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-us">
+        <div class="container">
+            <div class="section-title" data-reveal>
+                <h2>Why Choose Nexa Volt?</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item" data-reveal>
+                    <div class="feature-icon">✓</div>
+                    <div>
+                        <h4>UAE-Wide Coverage</h4>
+                        <p>Serving all 7 Emirates with dedicated local teams.</p>
+                    </div>
+                </div>
+                <div class="feature-item" data-reveal>
+                    <div class="feature-icon">✓</div>
+                    <div>
+                        <h4>Certified Technicians</h4>
+                        <p>Expert engineers trained in the latest EV technologies.</p>
+                    </div>
+                </div>
+                <div class="feature-item" data-reveal>
+                    <div class="feature-icon">✓</div>
+                    <div>
+                        <h4>Safety Compliant</h4>
+                        <p>Adhering to DEWA and international safety standards.</p>
+                    </div>
+                </div>
+                <div class="feature-item" data-reveal>
+                    <div class="feature-icon">✓</div>
+                    <div>
+                        <h4>24/7 Support</h4>
+                        <p>Round-the-clock assistance for your charging needs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-reveal>
+                <h2>Ready to Power Your Property with Smart EV Charging?</h2>
+                <div class="hero-btns">
+                    <a href="contact.html" class="btn btn-secondary">Request Quote</a>
+                    <a href="https://wa.me/971000000000" class="btn btn-outline">WhatsApp Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo-text">NEXA<span>VOLT</span></a>
+                    <p>Leading the transition to sustainable mobility in the UAE through innovative EV charging infrastructure.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">in</a>
+                        <a href="#" class="social-icon">ig</a>
+                        <a href="#" class="social-icon">fb</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Installation</a></li>
+                        <li><a href="services.html">Maintenance</a></li>
+                        <li><a href="services.html">Site Survey</a></li>
+                        <li><a href="services.html">Smart Charging</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>📍 Dubai, United Arab Emirates</p>
+                    <p>📞 +971-XXXXXXXXX</p>
+                    <p>✉️ info@nexavoltenergy.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nexa Volt Energy Solutions. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/971000000000" class="whatsapp-float" target="_blank">
+        W
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

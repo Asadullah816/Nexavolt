@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Nexa Volt Energy Solutions</title>
+    <meta name="description" content="Learn about Nexa Volt Energy Solutions, our mission, vision, and our commitment to powering the future of EV charging in the UAE.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-hero {
+            height: 400px;
+            background: linear-gradient(rgba(0, 43, 91, 0.8), rgba(0, 43, 91, 0.8)), url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=1920') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        .mission-vision {
+            padding: var(--section-padding);
+            background: var(--bg-light);
+        }
+
+        .mv-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .mv-card {
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-premium);
+            text-align: center;
+        }
+
+        .mv-icon {
+            font-size: 50px;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+
+        .values-section {
+            padding: var(--section-padding);
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .value-item {
+            padding: 30px;
+            border-left: 4px solid var(--secondary-color);
+            background: var(--bg-light);
+            border-radius: 0 15px 15px 0;
+        }
+
+        .timeline {
+            padding: var(--section-padding);
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .timeline-container {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline-item {
+            padding: 20px 40px;
+            position: relative;
+            border-left: 2px solid var(--secondary-color);
+            margin-left: 20px;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -11px;
+            top: 25px;
+            width: 20px;
+            height: 20px;
+            background: var(--secondary-color);
+            border-radius: 50%;
+        }
+
+        .timeline-date {
+            font-weight: 800;
+            color: var(--secondary-color);
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo-text">NEXA<span>VOLT</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html" class="btn btn-secondary">Get a Quote</a></li>
+                </ul>
+                <div class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 data-reveal>About Nexa Volt</h1>
+            <p data-reveal>Leading the UAE's transition to sustainable energy solutions.</p>
+        </div>
+    </section>
+
+    <!-- Company Story -->
+    <section class="story" style="padding: var(--section-padding);">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+                <div data-reveal>
+                    <h2 style="color: var(--primary-color);">Our Journey</h2>
+                    <p style="margin-bottom: 20px;">Founded in Dubai, Nexa Volt Energy Solutions emerged from a vision to bridge the gap in the UAE's electric vehicle infrastructure. As the nation moves towards a greener future, we recognized the critical need for professional, reliable, and high-end charging solutions.</p>
+                    <p>Today, we are proud to be a leading partner for residential, commercial, and industrial clients across the Emirates, providing end-to-end services from initial consultation to long-term maintenance.</p>
+                </div>
+                <div data-reveal>
+                    <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&q=80&w=800" alt="Our Team" style="border-radius: 20px; box-shadow: var(--shadow-premium);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="mission-vision">
+        <div class="container">
+            <div class="mv-grid">
+                <div class="mv-card" data-reveal>
+                    <div class="mv-icon">🎯</div>
+                    <h3>Our Mission</h3>
+                    <p>To accelerate the adoption of electric vehicles by providing reliable and smart charging infrastructure that exceeds international standards of safety and efficiency.</p>
+                </div>
+                <div class="mv-card" data-reveal>
+                    <div class="mv-icon">👁️</div>
+                    <h3>Our Vision</h3>
+                    <p>To become the leading EV charging solutions provider in the UAE, recognized for our innovation, technical excellence, and commitment to a sustainable future.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-title" data-reveal>
+                <h2>Our Core Values</h2>
+            </div>
+            <div class="values-grid">
+                <div class="value-item" data-reveal>
+                    <h4>Innovation</h4>
+                    <p>Constantly integrating the latest smart technologies into our charging solutions.</p>
+                </div>
+                <div class="value-item" data-reveal>
+                    <h4>Safety</h4>
+                    <p>Uncompromising adherence to global and local safety regulations in every installation.</p>
+                </div>
+                <div class="value-item" data-reveal>
+                    <h4>Reliability</h4>
+                    <p>Ensuring our clients' infrastructure is always ready when they need it.</p>
+                </div>
+                <div class="value-item" data-reveal>
+                    <h4>Sustainability</h4>
+                    <p>Driving the UAE towards a cleaner, greener, and more sustainable tomorrow.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline -->
+    <section class="timeline">
+        <div class="container">
+            <div class="section-title" data-reveal>
+                <h2 style="color: white;">Our Growth</h2>
+            </div>
+            <div class="timeline-container">
+                <div class="timeline-item" data-reveal>
+                    <div class="timeline-date">2021</div>
+                    <h4>Company Founded</h4>
+                    <p>Nexa Volt established in Dubai with a focus on residential EV installations.</p>
+                </div>
+                <div class="timeline-item" data-reveal>
+                    <div class="timeline-date">2022</div>
+                    <h4>Commercial Expansion</h4>
+                    <p>Launched dedicated solutions for commercial parking and shopping malls.</p>
+                </div>
+                <div class="timeline-item" data-reveal>
+                    <div class="timeline-date">2023</div>
+                    <h4>UAE-Wide Service</h4>
+                    <p>Expanded operations to cover all 7 Emirates with local support teams.</p>
+                </div>
+                <div class="timeline-item" data-reveal>
+                    <div class="timeline-date">2024</div>
+                    <h4>Smart Tech Integration</h4>
+                    <p>Introduced proprietary cloud-based management for large-scale charging networks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo-text">NEXA<span>VOLT</span></a>
+                    <p>Leading the transition to sustainable mobility in the UAE through innovative EV charging infrastructure.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Installation</a></li>
+                        <li><a href="services.html">Maintenance</a></li>
+                        <li><a href="services.html">Site Survey</a></li>
+                        <li><a href="services.html">Smart Charging</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>📍 Dubai, United Arab Emirates</p>
+                    <p>📞 +971-XXXXXXXXX</p>
+                    <p>✉️ info@nexavoltenergy.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nexa Volt Energy Solutions. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

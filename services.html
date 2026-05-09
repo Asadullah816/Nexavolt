@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Nexa Volt Energy Solutions</title>
+    <meta name="description" content="Explore our comprehensive EV charging services including installation, maintenance, site surveys, and smart charging solutions in the UAE.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-hero {
+            height: 400px;
+            background: linear-gradient(rgba(0, 43, 91, 0.8), rgba(0, 43, 91, 0.8)), url('https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&q=80&w=1920') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        .service-detail {
+            padding: var(--section-padding);
+        }
+
+        .service-detail:nth-child(even) {
+            background: var(--bg-light);
+        }
+
+        .service-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .service-row.reverse {
+            direction: rtl;
+        }
+
+        .service-row.reverse .service-text {
+            direction: ltr;
+        }
+
+        .service-text h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .service-text ul {
+            margin: 25px 0;
+        }
+
+        .service-text ul li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .service-text ul li::before {
+            content: '✓';
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+
+        .service-image img {
+            border-radius: 20px;
+            box-shadow: var(--shadow-premium);
+        }
+
+        .process-section {
+            padding: var(--section-padding);
+            background: var(--primary-color);
+            color: white;
+            text-align: center;
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .process-step {
+            position: relative;
+        }
+
+        .step-number {
+            width: 60px;
+            height: 60px;
+            background: var(--secondary-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 800;
+            margin: 0 auto 20px;
+        }
+
+        .faq-section {
+            padding: var(--section-padding);
+        }
+
+        .faq-grid {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+        }
+
+        .faq-question {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--primary-color);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-answer {
+            margin-top: 15px;
+            color: #666;
+            display: none;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo-text">NEXA<span>VOLT</span></a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="contact.html" class="btn btn-secondary">Get a Quote</a></li>
+                </ul>
+                <div class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1 data-reveal>Our Services</h1>
+            <p data-reveal>Comprehensive EV charging solutions tailored for the UAE market.</p>
+        </div>
+    </section>
+
+    <!-- Service 1: Installation -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-row">
+                <div class="service-text" data-reveal>
+                    <h2>EV Charger Installation</h2>
+                    <p>We provide professional installation services for all types of electric vehicle chargers, ensuring they are integrated seamlessly into your property's electrical system.</p>
+                    <ul>
+                        <li>Residential Villa Installations</li>
+                        <li>Commercial Building Solutions</li>
+                        <li>Public Parking Stations</li>
+                        <li>Industrial High-Power Charging</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Book Installation</a>
+                </div>
+                <div class="service-image" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&q=80&w=800" alt="Installation">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 2: Maintenance -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-row reverse">
+                <div class="service-text" data-reveal>
+                    <h2>Maintenance & Repair</h2>
+                    <p>Keep your charging infrastructure in peak condition with our comprehensive maintenance plans and rapid response repair services.</p>
+                    <ul>
+                        <li>Preventative Maintenance Contracts</li>
+                        <li>24/7 Emergency Repairs</li>
+                        <li>Software Updates & Diagnostics</li>
+                        <li>Hardware Component Replacement</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">View Plans</a>
+                </div>
+                <div class="service-image" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800" alt="Maintenance">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service 3: Site Survey -->
+    <section class="service-detail">
+        <div class="container">
+            <div class="service-row">
+                <div class="service-text" data-reveal>
+                    <h2>Site Survey & Consultation</h2>
+                    <p>Not sure what you need? Our experts conduct thorough site assessments to determine the best charging strategy for your location.</p>
+                    <ul>
+                        <li>Load Capacity Analysis</li>
+                        <li>Optimal Location Mapping</li>
+                        <li>Cost-Benefit Projections</li>
+                        <li>Regulatory Compliance Checks</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Request Survey</a>
+                </div>
+                <div class="service-image" data-reveal>
+                    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&q=80&w=800" alt="Consultation">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-title" data-reveal>
+                <h2 style="color: white;">Our Working Process</h2>
+            </div>
+            <div class="process-grid">
+                <div class="process-step" data-reveal>
+                    <div class="step-number">1</div>
+                    <h4>Consultation</h4>
+                    <p>Initial discussion to understand your requirements.</p>
+                </div>
+                <div class="process-step" data-reveal>
+                    <div class="step-number">2</div>
+                    <h4>Site Survey</h4>
+                    <p>Technical assessment of your electrical infrastructure.</p>
+                </div>
+                <div class="process-step" data-reveal>
+                    <div class="step-number">3</div>
+                    <h4>Installation</h4>
+                    <p>Professional setup by our certified technicians.</p>
+                </div>
+                <div class="process-step" data-reveal>
+                    <div class="step-number">4</div>
+                    <h4>Support</h4>
+                    <p>Ongoing maintenance and 24/7 technical assistance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-title" data-reveal>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item" data-reveal>
+                    <div class="faq-question">How long does a typical installation take? <span>+</span></div>
+                    <div class="faq-answer">For residential villas, installation usually takes 4-6 hours. Commercial projects vary based on the number of units and infrastructure requirements.</div>
+                </div>
+                <div class="faq-item" data-reveal>
+                    <div class="faq-question">Are your chargers compatible with all EV brands? <span>+</span></div>
+                    <div class="faq-answer">Yes, we provide Type 2 and CCS chargers that are compatible with Tesla, BMW, Mercedes, Audi, and all major EV brands in the UAE.</div>
+                </div>
+                <div class="faq-item" data-reveal>
+                    <div class="faq-question">Do you handle DEWA approvals? <span>+</span></div>
+                    <div class="faq-answer">Absolutely. We manage the entire process, including necessary permits and approvals from DEWA or relevant local authorities.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="index.html" class="logo-text">NEXA<span>VOLT</span></a>
+                    <p>Leading the transition to sustainable mobility in the UAE through innovative EV charging infrastructure.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Installation</a></li>
+                        <li><a href="services.html">Maintenance</a></li>
+                        <li><a href="services.html">Site Survey</a></li>
+                        <li><a href="services.html">Smart Charging</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p>📍 Dubai, United Arab Emirates</p>
+                    <p>📞 +971-XXXXXXXXX</p>
+                    <p>✉️ info@nexavoltenergy.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Nexa Volt Energy Solutions. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(q => {
+            q.addEventListener('click', () => {
+                const item = q.parentElement;
+                item.classList.toggle('active');
+                const span = q.querySelector('span');
+                span.innerText = item.classList.contains('active') ? '-' : '+';
+            });
+        });
+    </script>
+</body>
+</html>
